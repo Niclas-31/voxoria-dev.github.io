@@ -1,1 +1,1 @@
-**Voxoria - Offizielle Seite*
+**Voxoria - Offizielle Seite**
